@@ -1,0 +1,7 @@
+#summary Packet IDs
+
+= Client to Server =
+
+|| ID || Function ||
+|| 0 || Login packet ||
+|| 16 || Sent when the client shows the lobby screen, to let it know that it can see the world now. ||

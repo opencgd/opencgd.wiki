@@ -1,0 +1,21 @@
+#summary This is a list of the game IDs.
+
+= Introduction =
+
+ Each game has a game ID, and it is what the client uses to switch the current game over to when it looks it up. They really don't matter in the long run, but if you're working with a fresh decompiled JAR it's good to have.
+
+
+= Details =
+
+|| ID || Game ||
+|| 0 || Checkers
+|| 1 || Chess
+|| 2 || Battle Cruisers
+|| 3 || Quadlink
+|| 4 || Reversi
+|| 5 || Mystery Monster
+|| 6 || Mahjong
+|| 7 || Pairs
+|| 8 || Crypt
+|| 9 || Dungeon
+|| 10 || CyberWars

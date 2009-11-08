@@ -1,0 +1,11 @@
+#summary Some notes about running the server.
+
+For development we typically use Eclipse, so you can simply checkout the project.
+
+To show log messages on the server, you need to pass:
+
+{{{
+-Dsimplelog.configuration=file:simplelog.properties
+}}}
+
+to the Java process, and this can be done by editing the "VM Arguments" section on the Run configuration in Eclipse.

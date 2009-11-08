@@ -8,14 +8,14 @@
 = Details =
 
 || ID || Game ||
-|| 0 || Checkers
-|| 1 || Chess
-|| 2 || Battle Cruisers
-|| 3 || Quadlink
-|| 4 || Reversi
-|| 5 || Mystery Monster
-|| 6 || Mahjong
-|| 7 || Pairs
-|| 8 || Crypt
-|| 9 || Dungeon
-|| 10 || CyberWars
+|| 0 || Checkers ||
+|| 1 || Chess ||
+|| 2 || Battle Cruisers ||
+|| 3 || Quadlink ||
+|| 4 || Reversi ||
+|| 5 || Mystery Monster ||
+|| 6 || Mahjong ||
+|| 7 || Pairs ||
+|| 8 || Crypt ||
+|| 9 || Dungeon ||
+|| 10 || CyberWars ||

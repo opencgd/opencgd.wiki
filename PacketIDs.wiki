@@ -9,7 +9,7 @@
 || 3 || Chat message ||
 || 4 || Ping ||
 || 5 || Clicking buttons on an interface. ||
-|| 6 || unknown ||
+|| 6 || Request challenge with someone on the waiting list ||
 || 7 || Accept challenge ||
 || 8 || Decline challenge ||
 || 15 || Sent when the user enters a game and the interface pops up. 16 is sent right after with the ID of the game (see notes below). ||

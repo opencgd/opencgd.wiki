@@ -11,7 +11,7 @@
 || 5 || Change match filtering options ||
 || 6 || Request challenge with someone on the waiting list ||
 || 7 || Accept challenge ||
-|| 8 || Decline challenge ||
+|| 8 || Decline challenge (if the one asked) or Abort challenge (if the one asking) ||
 || 15 || Sent when the user enters a game and the interface pops up. 16 is sent right after with the ID of the game (see notes below). ||
 || 16 || Sent when the client chooses a game, or exits one. Zero means that it just quit one, and anything positive is the "current game ID", which needs to be subtracted by 1 in order to find the correct game ID. ||
 || 17 || Error reporting (string with the exception) ||

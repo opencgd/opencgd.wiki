@@ -5,7 +5,7 @@
 || ID || Function ||
 || 0 || Login packet ||
 || 1 || Might have something to do with reconnecting upon connection break ||
-|| 2 || Notify the server that the account is being created
+|| 2 || Notify the server that the account is being created ||
 || 3 || Chat message ||
 || 4 || Ping ||
 || 5 || Clicking buttons on an interface. ||

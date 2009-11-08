@@ -4,4 +4,7 @@
 
 || ID || Function ||
 || 0 || Login packet ||
-|| 16 || Sent when the client shows the lobby screen, to let it know that it can see the world now. ||
+|| 3 || Chat message ||
+|| 5 || Clicking buttons on an interface. ||
+|| 15 || Beginning new game (no data). Probably just signals the server to put the user in the lobby so it can be moved in the next second. ||
+|| 16 || Sent when the client chooses a game, or exits one. Zero means that it just quit one, and anything positive is the "current game ID". ||

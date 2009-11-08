@@ -8,7 +8,7 @@
 || 2 || Notify the server that the account is being created ||
 || 3 || Chat message ||
 || 4 || Ping ||
-|| 5 || Clicking buttons on an interface. ||
+|| 5 || Change match filtering options ||
 || 6 || Request challenge with someone on the waiting list ||
 || 7 || Accept challenge ||
 || 8 || Decline challenge ||
